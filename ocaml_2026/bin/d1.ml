@@ -4,15 +4,16 @@ let filename = "input/d1.txt"
 
 module StringMap = Map.Make(String)
 
-let get_ordered_counts lines = List.fold_left (fun counts id ->
+let get_ordered_counts lines = 
+  List.fold_left (fun counts id ->
     let count = match StringMap.find_opt id counts with
       | None -> 0
       | Some count -> count
     in
     StringMap.add id (count + 1) counts
   ) StringMap.empty lines
-      |> StringMap.bindings
-      |> List.sort (fun (_, a) (_, b) -> compare b a)
+    |> StringMap.bindings
+    |> List.sort (fun (_, a) (_, b) -> compare b a)
 
 let p1 lines =
   get_ordered_counts lines
