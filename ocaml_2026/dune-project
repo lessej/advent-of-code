@@ -1,0 +1,24 @@
+(lang dune 3.16)
+
+(name ocaml_2026)
+
+(generate_opam_files true)
+
+(source
+ (github username/reponame))
+
+(authors "Jesse Leung")
+
+(maintainers "Jesse Leung")
+
+(license LICENSE)
+
+(package
+ (name ocaml_2026)
+ (synopsis "AoC 2026")
+ (description "Advent of Code 2026")
+ (depends ocaml dune)
+ (tags
+  ()))
+
+; See the complete stanza docs at https://dune.readthedocs.io/en/stable/reference/dune-project/index.html
