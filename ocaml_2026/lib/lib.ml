@@ -3,7 +3,7 @@ let read_whole_file filename =
   let len = in_channel_length ic in
   let str = really_input_string ic len in
   close_in ic;
-  str
+  String.trim str
 
 let rec read_lines_channel ic =
   let open In_channel in
